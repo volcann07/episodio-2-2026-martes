@@ -1,0 +1,11 @@
+nombre=input("¿como te llamas?\n")
+print("nombre confirmado")
+raza=input("¿cual es tu raza?\n")
+print("raza confirmada")
+clase=input("¿cual es tu clase?\n")
+print("clase confirmada")
+nivel=int(input("¿cual es tu nivel?\n"))
+print("nivel confirmado")
+print("personaje completado")
+print("=====ficha de personaje====="
++"\nnombre: ",nombre,"\nraza: ",raza,"\nclase: ",clase,"\nnivel: ",nivel,"\nvida: ",nivel *8)
