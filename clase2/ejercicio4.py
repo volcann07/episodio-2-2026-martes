@@ -1,0 +1,15 @@
+nombre=input("nombre de tu personaje?\n")
+print("nombre de personaje confirmado")
+clase=input("cual es la clase de tu personaje?\n")
+print("clase de tu personaje confirmada")
+raza=input("cual es la raza de tu personaje?\n")
+print("raza de tu personaje confirmado")
+nivel=int(input("nivel de tu personaje?\n"))
+print("nivel de tu personaje confirmado")
+destreza=int(input("la destreza de tu personaje?\n"))
+print("destreza de tu personaje seta confirmada")
+print("personaje creado")
+print("=======ficha de tu personaje========"
++"\nnombre: " ,nombre,"\nclase" , clase,"\nraza: " ,raza,"\nnivel: ",nivel,
+"\nvida: ",nivel*10,"\ndestreza: " ,destreza,"\narmadura: ",destreza+10)
+print("ficha de personaje completada")
